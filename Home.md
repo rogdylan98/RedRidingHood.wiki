@@ -19,3 +19,5 @@ This project is inspired by Robinhood. Red Riding Hood allows a user to deposit 
 
 [API Documentation]:https://github.com/rogdylan98/RedRidingHood/wiki/API-Routes
 
+[Scorecard]:
+https://docs.google.com/spreadsheets/d/1rj_cM9IAuliTyE23MyHBFWliWAIKL97eA7elGaL-Z3A/edit#gid=122240886
