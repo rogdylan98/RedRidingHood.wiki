@@ -1,4 +1,4 @@
-#Welcome to the RedRidingHood wiki!
+# Welcome to the RedRidingHood wiki!
 
 This project is inspired by Robinhood. Red Riding Hood allows a user to deposit funds to their account and buy/sell stocks. 
 
