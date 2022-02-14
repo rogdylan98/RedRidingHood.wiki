@@ -9,7 +9,7 @@ This project is inspired by Robinhood. Red Riding Hood allows a user to deposit 
 ## [API Documentation]
 ## [Scorecard]
 
-[Feature List]: https://github.com/rogdylan98/RedRidingHood/wiki/Feature-List
+[Feature List]: https://github.com/rogdylan98/RedRidingHood/wiki/MVP-Feature-List
 
 [User Stories]:https://github.com/rogdylan98/RedRidingHood/wiki/User-Stories
 
