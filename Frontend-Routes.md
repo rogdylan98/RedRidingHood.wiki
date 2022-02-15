@@ -20,5 +20,5 @@ The post route allows the user to add stock to a list.
 
 # `Stock Information Page`
 This page displays important information about a stock and also a form to buy or sell the described stock.
-* `GET /stocks/:ticker
+* `GET /stocks/:ticker`
 * `POST /stocks/:ticker`
