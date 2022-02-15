@@ -35,6 +35,7 @@ DB diagram link: [here]
 ## `user stocks`
 | column name      | data type   | details                   |
 |------------------|-------------|---------------------------|
+| id               | integer     | not null, primary key     |
 | userid           | integer     | not null, fk              |
 | stockid          | integer     | not null, fk              |
 | shares           | integer     | not null                  |
