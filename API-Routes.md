@@ -16,7 +16,7 @@
 - ```GET``` ```/stocks/<stock:id>```
   - Used to get stock information
 
-# List
+# Lists
 - ```POST``` ```/lists```
   - This will be used to create a list
 - ```GET``` ```/lists/<user:id>```
